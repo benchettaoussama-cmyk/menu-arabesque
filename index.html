@@ -52,7 +52,7 @@ button:focus-visible,dialog :focus-visible{outline:3px solid #ffad05;outline-off
 <script>
 // Numéro WhatsApp du café, format international sans + ni espaces (ex. 213 suivi du numéro sans le 0).
 // Tant qu'il est vide, la page reste un simple menu.
-const WHATSAPP = '213666842082';
+const WHATSAPP = '';
 const TABLES = 12;
 if (/^\d{10,15}$/.test(WHATSAPP)) {
   const $ = s => document.querySelector(s), fmt = n => String(n).replace(/\B(?=(\d{3})+$)/g, '\u202f') + ' DA';
